@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Feedback</title>
+<style>
+body {
+  background: url('school.jpg') center/cover no-repeat fixed;
+  font-family: Arial;
+  text-align: center;
+  padding-top: 100px;
+}
+form {
+  background: white;
+  padding: 25px;
+  margin: auto;
+  width: 85%;
+  max-width: 300px;
+  border-radius: 10px;
+}
+input, select, button {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  box-sizing: border-box;
+}
+</style>
+</head>
+<body>
+<form action="https://formsubmit.co/ghskreeri19@gmail.com" method="POST">
+<input type="text" name="Student Name" placeholder="Name of the Student" required>
+<select name="Rating" required>
+<option value="">Select Rating</option>
+<option value="1">1</option>
+<option value="2">2</option>
+<option value="3">3</option>
+<option value="4">4</option>
+<option value="5">5</option>
+</select>
+<input type="hidden" name="_subject" value="Student Feedback">
+<button type="submit">Submit</button>
+</form>
+</body>
+</html>
