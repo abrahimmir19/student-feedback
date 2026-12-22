@@ -1,45 +1,135 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Student Feedback</title>
+
 <style>
+* {
+  box-sizing: border-box;
+}
+
 body {
-  background: url('school.jpg') center/cover no-repeat fixed;
-  font-family: Arial;
-  text-align: center;
-  padding-top: 100px;
+  margin: 0;
+  padding: 20px;
+  background: black;
+  font-family: Arial, sans-serif;
 }
+
+.photo-area {
+  background-image: url('school.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  width: 100%;
+  max-width: 900px;
+  aspect-ratio: 16 / 9;
+
+  margin: 100px auto;
+  border-radius: 25px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 form {
-  background: white;
-  padding: 25px;
-  margin: auto;
-  width: 85%;
-  max-width: 300px;
+  background: rgba(255,255,255,0.82);
+  padding: 22px;
+  width: 280px;
+  max-width: 85%;
   border-radius: 10px;
+  text-align: center;
 }
-input, select, button {
+
+h2 {
+  font-size: 20px;
+  color: black;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  color: #222;
+  margin-top: 15px;
+}
+
+input {
   width: 100%;
   padding: 12px;
-  margin: 10px 0;
-  box-sizing: border-box;
+  margin-top: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  color: black;
+  font-size: 16px;
+}
+
+button {
+  padding: 11px 22px;
+  background: #173b62;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-top: 18px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #245989;
+}
+
+@media (max-width: 480px) {
+  .photo-area {
+    margin: 80px auto;
+    aspect-ratio: 4 / 5;
+  }
+
+  form {
+    padding: 18px;
+  }
 }
 </style>
 </head>
+
 <body>
-<form action="https://formsubmit.co/ghskreeri19@gmail.com" method="POST">
-<input type="text" name="Student Name" placeholder="Name of the Student" required>
-<select name="Rating" required>
-<option value="">Select Rating</option>
-<option value="1">1</option>
-<option value="2">2</option>
-<option value="3">3</option>
-<option value="4">4</option>
-<option value="5">5</option>
-</select>
-<input type="hidden" name="_subject" value="Student Feedback">
+
+<div class="photo-area">
+
+<form action="https://formsubmit.co/YOUR_EMAIL@gmail.com"
+method="POST">
+
+<h2>Student Feedback</h2>
+
+<label>Name of student</label>
+<input
+type="text"
+name="Student Name"
+placeholder="Enter your name"
+required>
+
+<label>Rating out of 20</label>
+<input
+type="number"
+name="Rating"
+placeholder="Enter rating"
+min="1"
+max="20"
+required>
+
+<input type="hidden" name="_subject"
+value="New Student Feedback">
+
 <button type="submit">Submit</button>
+
 </form>
+
+</div>
+
 </body>
 </html>
